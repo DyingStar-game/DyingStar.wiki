@@ -1,1 +1,1 @@
-Welcome to the StarDeception wiki!
+Welcome to the DyingStar wiki!
